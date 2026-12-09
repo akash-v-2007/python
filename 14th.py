@@ -1,0 +1,10 @@
+a=['ravi','meena','karen']
+print(a)
+a.append('asha')
+print(a)
+a.insert(0,'divya')
+print(a)
+s=a.pop(0)
+a.remove('meena')
+print(s)
+print(a)
